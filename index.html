@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Website</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background-color: white;
+            font-family: Arial, sans-serif;
+            min-height: 100vh;
+        }
+
+        .container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            min-height: 100vh;
+            padding: 50px;
+        }
+
+        .text-content {
+            width: 45%;
+        }
+
+        .image-container {
+            width: 45%;
+            display: flex;
+            justify-content: flex-end;
+        }
+
+        .image-container img {
+            width: 100%;
+            max-width: 500px;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 25px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="text-content">
+            <h1>Welcome to My Website</h1>
+            <p>Your content goes here.</p>
+        </div>
+
+        <div class="image-container">
+            <img
+                src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=1000"
+                alt="Fresh healthy salad">
+        </div>
+
+    </div>
+
+</body>
+</html>
